@@ -5,6 +5,8 @@
 **Platform:** Microsoft Entra ID  
 **Architecture Model:** Zero Trust Identity  
 
+<img width="1536" height="1024" alt="ChatGPT Image Jan 28, 2026 at 04_04_48 PM" src="https://github.com/user-attachments/assets/b186c097-e149-4f3c-9edb-a6d6ac0934e6" />
+
 ---
 
 ## 📘 Project Overview
@@ -169,7 +171,18 @@ Validated elevation and audit logs.
 ![25](https://github.com/user-attachments/assets/ea760798-5ddd-4515-a382-a4c8012145c8)
 
 ![26](https://github.com/user-attachments/assets/ceec4339-bd11-447e-a6a2-98708206bcde)
+
 ![27](https://github.com/user-attachments/assets/fe893906-5397-434e-a6a8-892f53eda8f2)
+
+![28](https://github.com/user-attachments/assets/ce3f16a1-74f9-4acd-8c71-2477fd18c250)
+
+![29](https://github.com/user-attachments/assets/60dbbb63-3fc1-4a7f-9f73-bbb2e4cfbdcd)
+
+![30](https://github.com/user-attachments/assets/8dd85663-3d78-40c1-91da-e0fa6d44de19)
+
+![31](https://github.com/user-attachments/assets/4a12849e-7595-4717-9301-32a4f412d321)
+
+![32](https://github.com/user-attachments/assets/0cd4227b-7a36-4355-aa54-336150e9a785)
 
 ---
 
@@ -178,16 +191,33 @@ Validated elevation and audit logs.
 Validated enforcement through real sign-ins:
 
 - Workforce MFA enforcement  
-- Admin strong authentication  
 - Guest isolation  
 - Risk-based policy logic  
 - Privilege audit trail  
 
 📸 Evidence:
-- Sign-in logs  
-- Conditional Access results  
-- Authentication details  
-- PIM audit logs  
+
+![33](https://github.com/user-attachments/assets/0d186af3-213b-4472-a006-66a34797d940)
+
+![34](https://github.com/user-attachments/assets/35367b3d-0afa-41d6-8b81-993e9eedc807)
+
+![35](https://github.com/user-attachments/assets/31cbd061-9507-4da3-b06b-946df6b45d88)
+
+![36](https://github.com/user-attachments/assets/dd880cd8-2340-4408-8deb-84076f30aea4)
+
+![37](https://github.com/user-attachments/assets/97e6d679-83c0-4855-b800-a0e6a8791fb8)
+
+![38](https://github.com/user-attachments/assets/df12593d-7b8d-4e8e-9a85-fecac5e5b5e5)
+
+![39](https://github.com/user-attachments/assets/23a9c11b-ecc0-4496-b9f2-5d6924a5b8cf)
+
+![40](https://github.com/user-attachments/assets/0041dfd6-32e3-48a9-b25b-c5dd8133af10)
+
+![41](https://github.com/user-attachments/assets/c025a9e6-057e-479b-acdf-862fb393435e)
+
+![42](https://github.com/user-attachments/assets/1947e24f-ceae-4c04-b1b7-c027b378836d)
+
+![43](https://github.com/user-attachments/assets/00cd40ce-3cf2-46ca-b412-d9e01bce5a2e)
 
 ---
 
